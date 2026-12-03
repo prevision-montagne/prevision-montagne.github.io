@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-03T11:20+01:00",
+ "genere": "2026-12-03T18:10+01:00",
  "emission": "2026-12-03",
  "modele": "ECMWF IFS, 51 scénarios",
  "prevision": [
@@ -272,10 +272,10 @@
    "Hauteur de neige": "0 cm",
    "Isotherme 0 °C": "3000 m",
    "Limite pluie/neige": "NC",
-   "Mise à jour": "03/12/2026 07:05",
+   "Mise à jour": "03/12/2026 17:55",
    "Qualité de la neige": "NC",
    "Risque d’avalanche": "NC",
-   "Température": "5 °C (Ressentie 5 °C)",
+   "Température": "4 °C (Ressentie 4 °C)",
    "Vent": "2 km/h (Direction Est)",
    "État du ciel": "Soleil voilé"
   },
@@ -286,10 +286,10 @@
    "Hauteur de neige": "0 cm",
    "Isotherme 0 °C": "3000 m",
    "Limite pluie/neige": "NC",
-   "Mise à jour": "03/12/2026 07:05",
+   "Mise à jour": "03/12/2026 17:55",
    "Qualité de la neige": "NC",
    "Risque d’avalanche": "NC",
-   "Température": "5 °C (Ressentie 5 °C)",
+   "Température": "4 °C (Ressentie 4 °C)",
    "Vent": "2 km/h (Direction Est)",
    "État du ciel": "Soleil voilé"
   }
