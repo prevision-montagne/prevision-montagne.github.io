@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-04T11:20+01:00",
+ "genere": "2026-12-04T18:10+01:00",
  "emission": "2026-12-04",
  "modele": "ECMWF IFS, 51 scénarios",
  "prevision": [
@@ -272,11 +272,11 @@
    "Hauteur de neige": "0 cm",
    "Isotherme 0 °C": "2750 m",
    "Limite pluie/neige": "NC",
-   "Mise à jour": "04/12/2026 07:06",
+   "Mise à jour": "04/12/2026 17:55",
    "Qualité de la neige": "NC",
    "Risque d’avalanche": "NC",
    "Température": "5 °C (Ressentie 4 °C)",
-   "Vent": "4 km/h (Direction Sud-Est)",
+   "Vent": "3 km/h (Direction Sud-Est)",
    "État du ciel": "Soleil"
   },
   "mont arbois": {
@@ -286,11 +286,11 @@
    "Hauteur de neige": "0 cm",
    "Isotherme 0 °C": "2750 m",
    "Limite pluie/neige": "NC",
-   "Mise à jour": "04/12/2026 07:06",
+   "Mise à jour": "04/12/2026 17:55",
    "Qualité de la neige": "NC",
    "Risque d’avalanche": "NC",
    "Température": "5 °C (Ressentie 4 °C)",
-   "Vent": "4 km/h (Direction Sud-Est)",
+   "Vent": "3 km/h (Direction Sud-Est)",
    "État du ciel": "Soleil"
   }
  }
