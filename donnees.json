@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-05T11:20+01:00",
+ "genere": "2026-12-05T18:10+01:00",
  "emission": "2026-12-05",
  "modele": "ECMWF IFS, 51 scénarios",
  "prevision": [
@@ -267,30 +267,30 @@
  "bulletin": {
   "le bettex": {
    "Dernière chute de neige": "31/03/2026",
-   "Enneigement bas": "Bas : 0 cm / Haut : 0 cm",
-   "Enneigement haut": "Bas : 0 cm / Haut : 0 cm",
-   "Hauteur de neige": "0 cm",
-   "Isotherme 0 °C": "2550 m",
+   "Enneigement bas": "Bas : 0 cm / Haut : 40 cm",
+   "Enneigement haut": "Bas : 0 cm / Haut : 40 cm",
+   "Hauteur de neige": "5 cm",
+   "Isotherme 0 °C": "2500 m",
    "Limite pluie/neige": "NC",
-   "Mise à jour": "05/12/2026 07:05",
-   "Qualité de la neige": "NC",
-   "Risque d’avalanche": "NC",
-   "Température": "3 °C (Ressentie 3 °C)",
-   "Vent": "2 km/h (Direction Est)",
+   "Mise à jour": "05/12/2026 17:55",
+   "Qualité de la neige": "Neige damée",
+   "Risque d’avalanche": "1/5",
+   "Température": "2 °C (Ressentie 1 °C)",
+   "Vent": "3 km/h (Direction Sud-Est)",
    "État du ciel": "Soleil"
   },
   "mont arbois": {
    "Dernière chute de neige": "31/03/2026",
-   "Enneigement bas": "Bas : 0 cm / Haut : 0 cm",
-   "Enneigement haut": "Bas : 0 cm / Haut : 0 cm",
-   "Hauteur de neige": "0 cm",
-   "Isotherme 0 °C": "2550 m",
+   "Enneigement bas": "Bas : 0 cm / Haut : 40 cm",
+   "Enneigement haut": "Bas : 0 cm / Haut : 40 cm",
+   "Hauteur de neige": "40 cm",
+   "Isotherme 0 °C": "2500 m",
    "Limite pluie/neige": "NC",
-   "Mise à jour": "05/12/2026 07:05",
-   "Qualité de la neige": "NC",
-   "Risque d’avalanche": "NC",
-   "Température": "3 °C (Ressentie 3 °C)",
-   "Vent": "2 km/h (Direction Est)",
+   "Mise à jour": "05/12/2026 17:55",
+   "Qualité de la neige": "Neige damée",
+   "Risque d’avalanche": "1/5",
+   "Température": "2 °C (Ressentie 1 °C)",
+   "Vent": "3 km/h (Direction Sud-Est)",
    "État du ciel": "Soleil"
   }
  }
