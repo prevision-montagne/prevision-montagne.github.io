@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-06T07:40+01:00",
+ "genere": "2026-12-06T11:20+01:00",
  "emission": "2026-12-06",
  "modele": "ECMWF IFS, 51 scénarios",
  "prevision": [
@@ -30,7 +30,7 @@
    "p1": 7,
    "p10": 1,
    "bas": 0.0,
-   "haut": 0.1,
+   "haut": 0.2,
    "moyenne": 0.1,
    "mediane": 0.0,
    "brut_mediane": 0.0,
@@ -39,77 +39,77 @@
   {
    "jour": "2026-12-09",
    "p1": 71,
-   "p10": 28,
-   "bas": 0.5,
-   "haut": 12.5,
-   "moyenne": 5.4,
-   "mediane": 4.6,
-   "brut_mediane": 4.7,
+   "p10": 26,
+   "bas": 0.9,
+   "haut": 9.1,
+   "moyenne": 4.9,
+   "mediane": 4.4,
+   "brut_mediane": 4.8,
    "scenarios": 51
   },
   {
    "jour": "2026-12-10",
-   "p1": 78,
-   "p10": 40,
-   "bas": 1.1,
-   "haut": 16.1,
-   "moyenne": 8.1,
+   "p1": 75,
+   "p10": 39,
+   "bas": 0.5,
+   "haut": 15.9,
+   "moyenne": 7.9,
    "mediane": 7.8,
-   "brut_mediane": 5.5,
+   "brut_mediane": 5.1,
    "scenarios": 51
   },
   {
    "jour": "2026-12-11",
-   "p1": 54,
-   "p10": 12,
+   "p1": 52,
+   "p10": 14,
    "bas": 0.1,
-   "haut": 7.4,
-   "moyenne": 3.4,
-   "mediane": 3.0,
-   "brut_mediane": 2.6,
+   "haut": 11.1,
+   "moyenne": 4.3,
+   "mediane": 2.3,
+   "brut_mediane": 1.8,
    "scenarios": 51
   },
   {
    "jour": "2026-12-12",
-   "p1": 22,
-   "p10": 4,
+   "p1": 27,
+   "p10": 6,
    "bas": 0.1,
-   "haut": 2.0,
-   "moyenne": 0.8,
+   "haut": 6.3,
+   "moyenne": 1.8,
    "mediane": 0.1,
    "brut_mediane": 0.0,
    "scenarios": 51
   },
   {
    "jour": "2026-12-13",
-   "p1": 18,
-   "p10": 4,
+   "p1": 25,
+   "p10": 7,
    "bas": 0.0,
-   "haut": 1.8,
-   "moyenne": 0.8,
+   "haut": 7.0,
+   "moyenne": 2.4,
    "mediane": 0.1,
    "brut_mediane": 0.0,
    "scenarios": 51
   },
   {
    "jour": "2026-12-14",
-   "p1": 13,
-   "p10": 1,
+   "p1": 20,
+   "p10": 3,
    "bas": 0.0,
-   "haut": 0.8,
-   "moyenne": 0.3,
-   "mediane": 0.0,
+   "haut": 3.1,
+   "moyenne": 1.0,
+   "mediane": 0.1,
    "brut_mediane": 0.0,
    "scenarios": 51
   },
   {
    "jour": "2026-12-15",
-   "p1": 8,
-   "p10": 1,
+   "p1": 13,
+   "p10": 3,
    "bas": 0.0,
-   "haut": 0.2,
-   "moyenne": 0.2,
-   "mediane": 0.0,
+   "haut": 0.5,
+   "moyenne": 0.6,
+   "mediane": 0.1,
    "brut_mediane": 0.0,
    "scenarios": 51
   }
@@ -140,7 +140,7 @@
     "proba_precip": 0,
     "part_neige": null,
     "phase": "sec",
-    "temperature": 3.0,
+    "temperature": 2.9,
     "eau": 0.0
    },
    {
@@ -149,7 +149,7 @@
     "proba_precip": 0,
     "part_neige": null,
     "phase": "sec",
-    "temperature": -1.0,
+    "temperature": -1.1,
     "eau": 0.0
    },
    {
@@ -158,7 +158,7 @@
     "proba_precip": 0,
     "part_neige": null,
     "phase": "sec",
-    "temperature": -3.3,
+    "temperature": -3.1,
     "eau": 0.0
    },
    {
@@ -185,7 +185,7 @@
     "proba_precip": 0,
     "part_neige": null,
     "phase": "sec",
-    "temperature": -5.9,
+    "temperature": -5.7,
     "eau": 0.0
    }
   ],
@@ -196,7 +196,7 @@
     "proba_precip": 0,
     "part_neige": null,
     "phase": "sec",
-    "temperature": -3.1,
+    "temperature": -3.0,
     "eau": 0.0
    },
    {
@@ -205,7 +205,7 @@
     "proba_precip": 0,
     "part_neige": null,
     "phase": "sec",
-    "temperature": 2.3,
+    "temperature": 2.6,
     "eau": 0.0
    },
    {
@@ -214,7 +214,7 @@
     "proba_precip": 0,
     "part_neige": null,
     "phase": "sec",
-    "temperature": 2.1,
+    "temperature": 2.4,
     "eau": 0.0
    },
    {
@@ -223,7 +223,7 @@
     "proba_precip": 0,
     "part_neige": null,
     "phase": "sec",
-    "temperature": -2.4,
+    "temperature": -2.1,
     "eau": 0.0
    },
    {
@@ -232,7 +232,7 @@
     "proba_precip": 0,
     "part_neige": null,
     "phase": "sec",
-    "temperature": -4.9,
+    "temperature": -4.6,
     "eau": 0.0
    },
    {
@@ -241,7 +241,7 @@
     "proba_precip": 0,
     "part_neige": null,
     "phase": "sec",
-    "temperature": -5.5,
+    "temperature": -5.4,
     "eau": 0.0
    },
    {
@@ -259,7 +259,7 @@
     "proba_precip": 0,
     "part_neige": null,
     "phase": "sec",
-    "temperature": -6.7,
+    "temperature": -6.5,
     "eau": 0.0
    }
   ]
