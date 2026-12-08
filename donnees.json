@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-08T11:20+01:00",
+ "genere": "2026-12-08T18:10+01:00",
  "emission": "2026-12-08",
  "modele": "ECMWF IFS, 51 scénarios",
  "prevision": [
@@ -270,28 +270,28 @@
    "Enneigement bas": "Bas : 0 cm / Haut : 40 cm",
    "Enneigement haut": "Bas : 0 cm / Haut : 40 cm",
    "Hauteur de neige": "5 cm",
-   "Isotherme 0 °C": "2650 m",
+   "Isotherme 0 °C": "2700 m",
    "Limite pluie/neige": "NC",
-   "Mise à jour": "08/12/2026 07:14",
+   "Mise à jour": "08/12/2026 17:54",
    "Qualité de la neige": "Neige damée",
    "Risque d’avalanche": "1/5",
    "Température": "4 °C (Ressentie 3 °C)",
    "Vent": "3 km/h (Direction Ouest)",
-   "État du ciel": "Soleil"
+   "État du ciel": "Soleil voilé"
   },
   "mont arbois": {
    "Dernière chute de neige": "31/03/2026",
    "Enneigement bas": "Bas : 0 cm / Haut : 40 cm",
    "Enneigement haut": "Bas : 0 cm / Haut : 40 cm",
    "Hauteur de neige": "40 cm",
-   "Isotherme 0 °C": "2650 m",
+   "Isotherme 0 °C": "2700 m",
    "Limite pluie/neige": "NC",
-   "Mise à jour": "08/12/2026 07:14",
+   "Mise à jour": "08/12/2026 17:54",
    "Qualité de la neige": "Neige damée",
    "Risque d’avalanche": "1/5",
    "Température": "4 °C (Ressentie 3 °C)",
    "Vent": "3 km/h (Direction Ouest)",
-   "État du ciel": "Soleil"
+   "État du ciel": "Soleil voilé"
   }
  }
 }
