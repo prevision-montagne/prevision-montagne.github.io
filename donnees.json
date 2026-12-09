@@ -1,194 +1,120 @@
 {
- "genere": "2026-12-08T18:10+01:00",
- "emission": "2026-12-08",
+ "genere": "2026-12-09T07:40+01:00",
+ "emission": "2026-12-09",
  "modele": "ECMWF IFS, 51 scénarios",
  "prevision": [
   {
-   "jour": "2026-12-08",
-   "p1": 4,
-   "p10": 0,
-   "bas": 0.0,
-   "haut": 0.0,
-   "moyenne": 0.0,
-   "mediane": 0.0,
-   "brut_mediane": 0.0,
-   "scenarios": 51
-  },
-  {
    "jour": "2026-12-09",
-   "p1": 48,
-   "p10": 6,
-   "bas": 0.5,
-   "haut": 3.4,
-   "moyenne": 1.7,
-   "mediane": 1.5,
-   "brut_mediane": 1.9,
+   "p1": 55,
+   "p10": 7,
+   "bas": 0.7,
+   "haut": 3.2,
+   "moyenne": 1.9,
+   "mediane": 1.8,
+   "brut_mediane": 2.6,
    "scenarios": 51
   },
   {
    "jour": "2026-12-10",
-   "p1": 75,
-   "p10": 27,
-   "bas": 2.3,
-   "haut": 7.8,
+   "p1": 77,
+   "p10": 28,
+   "bas": 2.7,
+   "haut": 6.9,
    "moyenne": 4.6,
-   "mediane": 4.2,
-   "brut_mediane": 2.4,
+   "mediane": 3.9,
+   "brut_mediane": 2.8,
    "scenarios": 51
   },
   {
    "jour": "2026-12-11",
-   "p1": 34,
-   "p10": 5,
-   "bas": 0.2,
-   "haut": 4.7,
-   "moyenne": 1.5,
-   "mediane": 0.8,
-   "brut_mediane": 0.9,
+   "p1": 27,
+   "p10": 3,
+   "bas": 0.1,
+   "haut": 2.6,
+   "moyenne": 0.9,
+   "mediane": 0.5,
+   "brut_mediane": 0.8,
    "scenarios": 51
   },
   {
    "jour": "2026-12-12",
-   "p1": 23,
-   "p10": 5,
+   "p1": 15,
+   "p10": 1,
    "bas": 0.0,
-   "haut": 2.8,
-   "moyenne": 1.3,
+   "haut": 0.8,
+   "moyenne": 0.3,
    "mediane": 0.1,
    "brut_mediane": 0.0,
    "scenarios": 51
   },
   {
    "jour": "2026-12-13",
-   "p1": 44,
-   "p10": 15,
+   "p1": 50,
+   "p10": 20,
    "bas": 0.0,
-   "haut": 8.6,
-   "moyenne": 3.2,
-   "mediane": 0.7,
-   "brut_mediane": 1.4,
+   "haut": 11.0,
+   "moyenne": 3.9,
+   "mediane": 1.8,
+   "brut_mediane": 2.4,
    "scenarios": 51
   },
   {
    "jour": "2026-12-14",
-   "p1": 37,
-   "p10": 12,
+   "p1": 35,
+   "p10": 9,
    "bas": 0.0,
-   "haut": 10.5,
-   "moyenne": 3.1,
-   "mediane": 0.4,
-   "brut_mediane": 0.5,
+   "haut": 4.3,
+   "moyenne": 1.7,
+   "mediane": 0.8,
+   "brut_mediane": 0.6,
    "scenarios": 51
   },
   {
    "jour": "2026-12-15",
    "p1": 9,
-   "p10": 2,
+   "p10": 1,
    "bas": 0.0,
    "haut": 0.2,
-   "moyenne": 0.4,
+   "moyenne": 0.1,
    "mediane": 0.0,
    "brut_mediane": 0.0,
    "scenarios": 51
   },
   {
    "jour": "2026-12-16",
-   "p1": 11,
-   "p10": 2,
+   "p1": 17,
+   "p10": 4,
    "bas": 0.0,
-   "haut": 1.2,
-   "moyenne": 0.4,
-   "mediane": 0.0,
+   "haut": 2.6,
+   "moyenne": 1.0,
+   "mediane": 0.1,
    "brut_mediane": 0.0,
    "scenarios": 51
   },
   {
    "jour": "2026-12-17",
-   "p1": 25,
-   "p10": 9,
+   "p1": 42,
+   "p10": 17,
    "bas": 0.0,
-   "haut": 6.9,
-   "moyenne": 1.9,
-   "mediane": 0.1,
-   "brut_mediane": 0.0,
+   "haut": 11.4,
+   "moyenne": 3.7,
+   "mediane": 0.7,
+   "brut_mediane": 1.0,
+   "scenarios": 51
+  },
+  {
+   "jour": "2026-12-18",
+   "p1": 45,
+   "p10": 19,
+   "bas": 0.0,
+   "haut": 16.0,
+   "moyenne": 4.9,
+   "mediane": 1.3,
+   "brut_mediane": 0.7,
    "scenarios": 51
   }
  ],
  "tranches_3h": {
-  "2026-12-08": [
-   {
-    "debut": "07",
-    "fin": "10",
-    "proba_precip": 0,
-    "part_neige": null,
-    "phase": "sec",
-    "temperature": -3.7,
-    "eau": 0.0
-   },
-   {
-    "debut": "10",
-    "fin": "13",
-    "proba_precip": 0,
-    "part_neige": null,
-    "phase": "sec",
-    "temperature": 1.6,
-    "eau": 0.0
-   },
-   {
-    "debut": "13",
-    "fin": "16",
-    "proba_precip": 0,
-    "part_neige": null,
-    "phase": "sec",
-    "temperature": 1.6,
-    "eau": 0.0
-   },
-   {
-    "debut": "16",
-    "fin": "19",
-    "proba_precip": 0,
-    "part_neige": null,
-    "phase": "sec",
-    "temperature": -1.9,
-    "eau": 0.0
-   },
-   {
-    "debut": "19",
-    "fin": "22",
-    "proba_precip": 0,
-    "part_neige": null,
-    "phase": "sec",
-    "temperature": -4.1,
-    "eau": 0.0
-   },
-   {
-    "debut": "22",
-    "fin": "01",
-    "proba_precip": 0,
-    "part_neige": null,
-    "phase": "sec",
-    "temperature": -5.3,
-    "eau": 0.0
-   },
-   {
-    "debut": "01",
-    "fin": "04",
-    "proba_precip": 0,
-    "part_neige": null,
-    "phase": "sec",
-    "temperature": -6.2,
-    "eau": 0.0
-   },
-   {
-    "debut": "04",
-    "fin": "07",
-    "proba_precip": 0,
-    "part_neige": null,
-    "phase": "sec",
-    "temperature": -6.4,
-    "eau": 0.0
-   }
-  ],
   "2026-12-09": [
    {
     "debut": "07",
@@ -196,31 +122,31 @@
     "proba_precip": 0,
     "part_neige": null,
     "phase": "sec",
-    "temperature": -4.0,
+    "temperature": -4.1,
     "eau": 0.0
    },
    {
     "debut": "10",
     "fin": "13",
-    "proba_precip": 8,
+    "proba_precip": 2,
     "part_neige": 100,
     "phase": "sec",
-    "temperature": -1.2,
-    "eau": 0.5
+    "temperature": -1.0,
+    "eau": 0.6
    },
    {
     "debut": "13",
     "fin": "16",
-    "proba_precip": 25,
+    "proba_precip": 33,
     "part_neige": 100,
-    "phase": "sec",
+    "phase": "neige",
     "temperature": -0.7,
     "eau": 0.5
    },
    {
     "debut": "16",
     "fin": "19",
-    "proba_precip": 47,
+    "proba_precip": 88,
     "part_neige": 100,
     "phase": "neige",
     "temperature": -1.2,
@@ -229,16 +155,16 @@
    {
     "debut": "19",
     "fin": "22",
-    "proba_precip": 88,
+    "proba_precip": 98,
     "part_neige": 100,
     "phase": "neige",
     "temperature": -1.4,
-    "eau": 1.5
+    "eau": 2.0
    },
    {
     "debut": "22",
     "fin": "01",
-    "proba_precip": 78,
+    "proba_precip": 94,
     "part_neige": 100,
     "phase": "neige",
     "temperature": -1.1,
@@ -247,19 +173,93 @@
    {
     "debut": "01",
     "fin": "04",
-    "proba_precip": 65,
+    "proba_precip": 55,
     "part_neige": 100,
     "phase": "neige",
     "temperature": -0.8,
-    "eau": 1.2
+    "eau": 0.7
    },
    {
     "debut": "04",
     "fin": "07",
-    "proba_precip": 76,
+    "proba_precip": 67,
     "part_neige": 100,
     "phase": "neige",
-    "temperature": -0.7,
+    "temperature": -0.6,
+    "eau": 1.0
+   }
+  ],
+  "2026-12-10": [
+   {
+    "debut": "07",
+    "fin": "10",
+    "proba_precip": 65,
+    "part_neige": 100,
+    "phase": "neige",
+    "temperature": 0.0,
+    "eau": 0.7
+   },
+   {
+    "debut": "10",
+    "fin": "13",
+    "proba_precip": 33,
+    "part_neige": 89,
+    "phase": "neige",
+    "temperature": 0.8,
+    "eau": 0.5
+   },
+   {
+    "debut": "13",
+    "fin": "16",
+    "proba_precip": 65,
+    "part_neige": 93,
+    "phase": "neige",
+    "temperature": 0.7,
+    "eau": 0.7
+   },
+   {
+    "debut": "16",
+    "fin": "19",
+    "proba_precip": 96,
+    "part_neige": 100,
+    "phase": "neige",
+    "temperature": -0.1,
+    "eau": 3.2
+   },
+   {
+    "debut": "19",
+    "fin": "22",
+    "proba_precip": 100,
+    "part_neige": 100,
+    "phase": "neige",
+    "temperature": -0.5,
+    "eau": 8.1
+   },
+   {
+    "debut": "22",
+    "fin": "01",
+    "proba_precip": 100,
+    "part_neige": 100,
+    "phase": "neige",
+    "temperature": -0.8,
+    "eau": 6.3
+   },
+   {
+    "debut": "01",
+    "fin": "04",
+    "proba_precip": 94,
+    "part_neige": 100,
+    "phase": "neige",
+    "temperature": -1.2,
+    "eau": 2.0
+   },
+   {
+    "debut": "04",
+    "fin": "07",
+    "proba_precip": 51,
+    "part_neige": 100,
+    "phase": "neige",
+    "temperature": -1.6,
     "eau": 1.0
    }
   ]
@@ -270,13 +270,13 @@
    "Enneigement bas": "Bas : 0 cm / Haut : 40 cm",
    "Enneigement haut": "Bas : 0 cm / Haut : 40 cm",
    "Hauteur de neige": "5 cm",
-   "Isotherme 0 °C": "2700 m",
+   "Isotherme 0 °C": "1900 m",
    "Limite pluie/neige": "NC",
-   "Mise à jour": "08/12/2026 17:54",
+   "Mise à jour": "09/12/2026 07:07",
    "Qualité de la neige": "Neige damée",
    "Risque d’avalanche": "1/5",
-   "Température": "4 °C (Ressentie 3 °C)",
-   "Vent": "3 km/h (Direction Ouest)",
+   "Température": "3 °C (Ressentie 1 °C)",
+   "Vent": "8 km/h (Direction Ouest)",
    "État du ciel": "Soleil voilé"
   },
   "mont arbois": {
@@ -284,13 +284,13 @@
    "Enneigement bas": "Bas : 0 cm / Haut : 40 cm",
    "Enneigement haut": "Bas : 0 cm / Haut : 40 cm",
    "Hauteur de neige": "40 cm",
-   "Isotherme 0 °C": "2700 m",
+   "Isotherme 0 °C": "1900 m",
    "Limite pluie/neige": "NC",
-   "Mise à jour": "08/12/2026 17:54",
+   "Mise à jour": "09/12/2026 07:07",
    "Qualité de la neige": "Neige damée",
    "Risque d’avalanche": "1/5",
-   "Température": "4 °C (Ressentie 3 °C)",
-   "Vent": "3 km/h (Direction Ouest)",
+   "Température": "3 °C (Ressentie 1 °C)",
+   "Vent": "8 km/h (Direction Ouest)",
    "État du ciel": "Soleil voilé"
   }
  }
