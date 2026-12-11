@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-11T11:20+01:00",
+ "genere": "2026-12-11T18:10+01:00",
  "emission": "2026-12-11",
  "modele": "ECMWF IFS, 51 scénarios",
  "prevision": [
@@ -266,32 +266,32 @@
  },
  "bulletin": {
   "le bettex": {
-   "Dernière chute de neige": "31/03/2026",
-   "Enneigement bas": "Bas : 0 cm / Haut : 40 cm",
-   "Enneigement haut": "Bas : 0 cm / Haut : 40 cm",
-   "Hauteur de neige": "5 cm",
-   "Isotherme 0 °C": "1450 m",
-   "Limite pluie/neige": "1200 m",
-   "Mise à jour": "11/12/2026 07:07",
+   "Dernière chute de neige": "11/12/2026",
+   "Enneigement bas": "Bas : 0 cm / Haut : 75 cm",
+   "Enneigement haut": "Bas : 0 cm / Haut : 75 cm",
+   "Hauteur de neige": "8 cm",
+   "Isotherme 0 °C": "1500 m",
+   "Limite pluie/neige": "1000 m",
+   "Mise à jour": "11/12/2026 17:55",
    "Qualité de la neige": "Neige damée",
-   "Risque d’avalanche": "1/5",
-   "Température": "-1 °C (Ressentie -6 °C)",
-   "Vent": "19 km/h (Direction Nord)",
-   "État du ciel": "Ciel Variable, faibles chutes de neige"
+   "Risque d’avalanche": "3/5",
+   "Température": "NC (Ressentie -5 °C)",
+   "Vent": "19 km/h (Direction Nord-Ouest)",
+   "État du ciel": "Couvert, faibles chutes de neige"
   },
   "mont arbois": {
-   "Dernière chute de neige": "31/03/2026",
-   "Enneigement bas": "Bas : 0 cm / Haut : 40 cm",
-   "Enneigement haut": "Bas : 0 cm / Haut : 40 cm",
-   "Hauteur de neige": "40 cm",
-   "Isotherme 0 °C": "1450 m",
-   "Limite pluie/neige": "1200 m",
-   "Mise à jour": "11/12/2026 07:07",
+   "Dernière chute de neige": "11/12/2026",
+   "Enneigement bas": "Bas : 0 cm / Haut : 75 cm",
+   "Enneigement haut": "Bas : 0 cm / Haut : 75 cm",
+   "Hauteur de neige": "75 cm",
+   "Isotherme 0 °C": "1500 m",
+   "Limite pluie/neige": "1000 m",
+   "Mise à jour": "11/12/2026 17:55",
    "Qualité de la neige": "Neige damée",
-   "Risque d’avalanche": "1/5",
-   "Température": "-1 °C (Ressentie -6 °C)",
-   "Vent": "19 km/h (Direction Nord)",
-   "État du ciel": "Ciel Variable, faibles chutes de neige"
+   "Risque d’avalanche": "3/5",
+   "Température": "NC (Ressentie -5 °C)",
+   "Vent": "19 km/h (Direction Nord-Ouest)",
+   "État du ciel": "Couvert, faibles chutes de neige"
   }
  }
 }
