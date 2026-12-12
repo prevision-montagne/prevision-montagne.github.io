@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-12T11:20+01:00",
+ "genere": "2026-12-12T18:10+01:00",
  "emission": "2026-12-12",
  "modele": "ECMWF IFS, 51 scénarios",
  "prevision": [
@@ -272,11 +272,11 @@
    "Hauteur de neige": "8 cm",
    "Isotherme 0 °C": "1350 m",
    "Limite pluie/neige": "NC",
-   "Mise à jour": "12/12/2026 07:05",
+   "Mise à jour": "12/12/2026 17:55",
    "Qualité de la neige": "Neige damée",
    "Risque d’avalanche": "3/5",
-   "Température": "-1 °C (Ressentie -4 °C)",
-   "Vent": "9 km/h (Direction Nord-Ouest)",
+   "Température": "-1 °C (Ressentie -5 °C)",
+   "Vent": "14 km/h (Direction Nord-Ouest)",
    "État du ciel": "Soleil"
   },
   "mont arbois": {
@@ -286,11 +286,11 @@
    "Hauteur de neige": "75 cm",
    "Isotherme 0 °C": "1350 m",
    "Limite pluie/neige": "NC",
-   "Mise à jour": "12/12/2026 07:05",
+   "Mise à jour": "12/12/2026 17:55",
    "Qualité de la neige": "Neige damée",
    "Risque d’avalanche": "3/5",
-   "Température": "-1 °C (Ressentie -4 °C)",
-   "Vent": "9 km/h (Direction Nord-Ouest)",
+   "Température": "-1 °C (Ressentie -5 °C)",
+   "Vent": "14 km/h (Direction Nord-Ouest)",
    "État du ciel": "Soleil"
   }
  }
