@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-14T11:20+01:00",
+ "genere": "2026-12-14T18:10+01:00",
  "emission": "2026-12-14",
  "modele": "ECMWF IFS, 51 scénarios",
  "prevision": [
@@ -267,31 +267,31 @@
  "bulletin": {
   "le bettex": {
    "Dernière chute de neige": "11/12/2026",
-   "Enneigement bas": "Bas : 0 cm / Haut : 70 cm",
-   "Enneigement haut": "Bas : 0 cm / Haut : 70 cm",
+   "Enneigement bas": "Bas : 0 cm / Haut : 75 cm",
+   "Enneigement haut": "Bas : 0 cm / Haut : 75 cm",
    "Hauteur de neige": "8 cm",
-   "Isotherme 0 °C": "1800 m",
+   "Isotherme 0 °C": "1950 m",
    "Limite pluie/neige": "NC",
-   "Mise à jour": "14/12/2026 07:06",
+   "Mise à jour": "14/12/2026 17:56",
    "Qualité de la neige": "Neige damée",
    "Risque d’avalanche": "3/5",
-   "Température": "1 °C (Ressentie -1 °C)",
-   "Vent": "7 km/h (Direction Nord-Ouest)",
-   "État du ciel": "Soleil"
+   "Température": "2 °C (Ressentie -1 °C)",
+   "Vent": "11 km/h (Direction Nord)",
+   "État du ciel": "Belles éclaircies, passages nuageux"
   },
   "mont arbois": {
-   "Dernière chute de neige": "11/12/2026",
-   "Enneigement bas": "Bas : 0 cm / Haut : 70 cm",
-   "Enneigement haut": "Bas : 0 cm / Haut : 70 cm",
-   "Hauteur de neige": "70 cm",
-   "Isotherme 0 °C": "1800 m",
+   "Dernière chute de neige": "14/12/2026",
+   "Enneigement bas": "Bas : 0 cm / Haut : 75 cm",
+   "Enneigement haut": "Bas : 0 cm / Haut : 75 cm",
+   "Hauteur de neige": "75 cm",
+   "Isotherme 0 °C": "1950 m",
    "Limite pluie/neige": "NC",
-   "Mise à jour": "14/12/2026 07:06",
+   "Mise à jour": "14/12/2026 17:56",
    "Qualité de la neige": "Neige damée",
    "Risque d’avalanche": "3/5",
-   "Température": "1 °C (Ressentie -1 °C)",
-   "Vent": "7 km/h (Direction Nord-Ouest)",
-   "État du ciel": "Soleil"
+   "Température": "2 °C (Ressentie -1 °C)",
+   "Vent": "11 km/h (Direction Nord)",
+   "État du ciel": "Belles éclaircies, passages nuageux"
   }
  }
 }
