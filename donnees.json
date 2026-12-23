@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-23T07:40+01:00",
+ "genere": "2026-12-23T11:20+01:00",
  "emission": "2026-12-23",
  "modele": "ECMWF IFS, 51 scénarios",
  "prevision": [
@@ -20,7 +20,7 @@
    "p10": 0,
    "bas": 0.0,
    "haut": 0.1,
-   "moyenne": 0.1,
+   "moyenne": 0.0,
    "mediane": 0.0,
    "brut_mediane": 0.0,
    "scenarios": 51
@@ -38,13 +38,13 @@
   },
   {
    "jour": "2026-12-26",
-   "p1": 5,
+   "p1": 4,
    "p10": 1,
    "bas": 0.0,
-   "haut": 1.1,
-   "moyenne": 0.4,
+   "haut": 0.9,
+   "moyenne": 0.3,
    "mediane": 0.1,
-   "brut_mediane": 0.4,
+   "brut_mediane": 0.2,
    "scenarios": 51
   },
   {
@@ -55,7 +55,7 @@
    "haut": 1.4,
    "moyenne": 0.6,
    "mediane": 0.1,
-   "brut_mediane": 0.2,
+   "brut_mediane": 0.4,
    "scenarios": 51
   },
   {
@@ -71,7 +71,7 @@
   },
   {
    "jour": "2026-12-29",
-   "p1": 10,
+   "p1": 11,
    "p10": 2,
    "bas": 0.0,
    "haut": 0.4,
@@ -83,34 +83,34 @@
   {
    "jour": "2026-12-30",
    "p1": 55,
-   "p10": 25,
-   "bas": 0.1,
-   "haut": 13.0,
-   "moyenne": 5.2,
-   "mediane": 2.0,
-   "brut_mediane": 2.9,
+   "p10": 24,
+   "bas": 0.2,
+   "haut": 13.9,
+   "moyenne": 5.0,
+   "mediane": 2.7,
+   "brut_mediane": 2.8,
    "scenarios": 51
   },
   {
    "jour": "2026-12-31",
-   "p1": 77,
-   "p10": 43,
-   "bas": 0.3,
-   "haut": 24.6,
-   "moyenne": 11.0,
-   "mediane": 10.0,
+   "p1": 81,
+   "p10": 44,
+   "bas": 0.7,
+   "haut": 23.7,
+   "moyenne": 11.5,
+   "mediane": 10.6,
    "brut_mediane": 6.7,
    "scenarios": 51
   },
   {
    "jour": "2027-01-01",
-   "p1": 66,
-   "p10": 38,
-   "bas": 0.0,
-   "haut": 26.1,
-   "moyenne": 9.9,
-   "mediane": 7.3,
-   "brut_mediane": 5.1,
+   "p1": 64,
+   "p10": 36,
+   "bas": 0.1,
+   "haut": 24.2,
+   "moyenne": 11.0,
+   "mediane": 6.9,
+   "brut_mediane": 2.6,
    "scenarios": 51
   }
  ],
@@ -122,7 +122,7 @@
     "proba_precip": 0,
     "part_neige": null,
     "phase": "sec",
-    "temperature": -1.8,
+    "temperature": -1.2,
     "eau": 0.0
    },
    {
@@ -131,7 +131,7 @@
     "proba_precip": 6,
     "part_neige": 100,
     "phase": "sec",
-    "temperature": -0.8,
+    "temperature": -0.6,
     "eau": 0.5
    },
    {
@@ -140,7 +140,7 @@
     "proba_precip": 0,
     "part_neige": null,
     "phase": "sec",
-    "temperature": -0.5,
+    "temperature": -0.6,
     "eau": 0.0
    },
    {
@@ -149,7 +149,7 @@
     "proba_precip": 0,
     "part_neige": null,
     "phase": "sec",
-    "temperature": -2.5,
+    "temperature": -2.1,
     "eau": 0.0
    },
    {
@@ -158,7 +158,7 @@
     "proba_precip": 0,
     "part_neige": null,
     "phase": "sec",
-    "temperature": -4.6,
+    "temperature": -4.3,
     "eau": 0.0
    },
    {
@@ -167,7 +167,7 @@
     "proba_precip": 0,
     "part_neige": null,
     "phase": "sec",
-    "temperature": -6.0,
+    "temperature": -5.7,
     "eau": 0.0
    },
    {
@@ -176,7 +176,7 @@
     "proba_precip": 0,
     "part_neige": null,
     "phase": "sec",
-    "temperature": -6.2,
+    "temperature": -5.2,
     "eau": 0.0
    },
    {
@@ -185,7 +185,7 @@
     "proba_precip": 0,
     "part_neige": null,
     "phase": "sec",
-    "temperature": -4.7,
+    "temperature": -3.9,
     "eau": 0.0
    }
   ],
@@ -196,7 +196,7 @@
     "proba_precip": 0,
     "part_neige": null,
     "phase": "sec",
-    "temperature": -2.1,
+    "temperature": -1.5,
     "eau": 0.0
    },
    {
@@ -214,7 +214,7 @@
     "proba_precip": 0,
     "part_neige": null,
     "phase": "sec",
-    "temperature": 3.7,
+    "temperature": 3.6,
     "eau": 0.0
    },
    {
@@ -223,7 +223,7 @@
     "proba_precip": 0,
     "part_neige": null,
     "phase": "sec",
-    "temperature": 0.6,
+    "temperature": 1.5,
     "eau": 0.0
    },
    {
@@ -232,34 +232,34 @@
     "proba_precip": 0,
     "part_neige": null,
     "phase": "sec",
-    "temperature": -0.4,
+    "temperature": 0.8,
     "eau": 0.0
    },
    {
     "debut": "22",
     "fin": "01",
     "proba_precip": 24,
-    "part_neige": 89,
+    "part_neige": 78,
     "phase": "sec",
-    "temperature": 0.1,
+    "temperature": 1.0,
     "eau": 0.8
    },
    {
     "debut": "01",
     "fin": "04",
     "proba_precip": 53,
-    "part_neige": 86,
-    "phase": "neige",
-    "temperature": 0.5,
+    "part_neige": 73,
+    "phase": "mixte",
+    "temperature": 1.0,
     "eau": 1.0
    },
    {
     "debut": "04",
     "fin": "07",
     "proba_precip": 31,
-    "part_neige": 68,
+    "part_neige": 59,
     "phase": "mixte",
-    "temperature": 0.7,
+    "temperature": 1.1,
     "eau": 1.0
    }
   ]
