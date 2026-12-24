@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-24T11:20+01:00",
+ "genere": "2026-12-24T18:10+01:00",
  "emission": "2026-12-24",
  "modele": "ECMWF IFS, 51 scénarios",
  "prevision": [
@@ -267,29 +267,29 @@
  "bulletin": {
   "le bettex": {
    "Dernière chute de neige": "20/12/2026",
-   "Enneigement bas": "Bas : 0 cm / Haut : 90 cm",
-   "Enneigement haut": "Bas : 0 cm / Haut : 90 cm",
+   "Enneigement bas": "Bas : 0 cm / Haut : 80 cm",
+   "Enneigement haut": "Bas : 0 cm / Haut : 80 cm",
    "Hauteur de neige": "30 cm",
    "Isotherme 0 °C": "2350 m",
    "Limite pluie/neige": "NC",
-   "Mise à jour": "24/12/2026 07:06",
+   "Mise à jour": "24/12/2026 17:56",
    "Qualité de la neige": "Neige damée",
    "Risque d’avalanche": "3/5",
-   "Température": "4 °C (Ressentie 1 °C)",
+   "Température": "5 °C (Ressentie 2 °C)",
    "Vent": "13 km/h (Direction Nord)",
    "État du ciel": "Soleil"
   },
   "mont arbois": {
    "Dernière chute de neige": "21/12/2026",
-   "Enneigement bas": "Bas : 0 cm / Haut : 90 cm",
-   "Enneigement haut": "Bas : 0 cm / Haut : 90 cm",
-   "Hauteur de neige": "90 cm",
+   "Enneigement bas": "Bas : 0 cm / Haut : 80 cm",
+   "Enneigement haut": "Bas : 0 cm / Haut : 80 cm",
+   "Hauteur de neige": "80 cm",
    "Isotherme 0 °C": "2350 m",
    "Limite pluie/neige": "NC",
-   "Mise à jour": "24/12/2026 07:06",
+   "Mise à jour": "24/12/2026 17:56",
    "Qualité de la neige": "Neige damée",
    "Risque d’avalanche": "3/5",
-   "Température": "4 °C (Ressentie 1 °C)",
+   "Température": "5 °C (Ressentie 2 °C)",
    "Vent": "13 km/h (Direction Nord)",
    "État du ciel": "Soleil"
   }
